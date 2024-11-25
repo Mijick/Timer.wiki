@@ -3,7 +3,8 @@
 - [Installation](Installation)
 - [Timer Initialising](Timer-Initialising)
 - [Timer Set-Up](Timer-Set-Up)
-- [Timer State Control](Timer-Declaration)
+- [Timer State Control](Timer-State-Control)
+- [Timer State Observing](Timer-State-Observing)
 - [Demo Project](https://github.com/Mijick/Timer-Demo) ↗
 
 ### Information
