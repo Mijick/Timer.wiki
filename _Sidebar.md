@@ -1,7 +1,7 @@
 ### Getting Started
 - [Requirements](Requirements)
 - [Installation](Installation)
-- [Timer Initialising](Setup)
+- [Timer Initialising](Timer-Initialising)
 - [Timer Declaration](Timer-Declaration)
 - [Timer State Control](Timer-Declaration)
 - [Demo Project](https://github.com/Mijick/Timer-Demo) ↗
