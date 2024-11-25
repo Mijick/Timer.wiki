@@ -6,14 +6,14 @@ This page presents various options for incorporating `MijickTimer` into your app
 > [!Note]
 > `MTimerID` structure is used to initialize and register `MTimer`. It allows to get an access to a specific `MTimer` from any place in the app.
 
-### Step 1: Create `Timer ID`
+### Step 1: Create Timer ID
 
 It's always possible to initialize `MTimerID` with using a `String` value
 ``` swift
  MTimerID(rawValue: "Some Timer ID")
 ```
 
-#### Create static `MTimerID` properties. 
+#### Create static MTimerID properties. 
 We advice to create a static properties to simplify the process of accessing the Timer ID
 ``` swift
 extension MTimerID {
