@@ -1,3 +1,5 @@
+> **I give myself very good advice, but I very seldom follow it**
+
 ## Timer Initialising
 This page presents various options for incorporating `MijickTimer` into your application. We begin by outlining the limitations of each method, helping you select the approach that best suits your requirements. While the code examples are based on iOS, they should also be compatible with macOS.
 
