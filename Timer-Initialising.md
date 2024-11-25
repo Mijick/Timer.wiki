@@ -8,7 +8,7 @@ This page presents various options for incorporating `MijickTimer` into your app
 
 ### Step 1: Create Timer ID
 
-It's always possible to initialize `MTimerID` with using a `String` value
+#### Initialisation with String value 
 ``` swift
  MTimerID(rawValue: "Some Timer ID")
 ```
@@ -23,7 +23,7 @@ extension MTimerID {
 }
 ```
 
-### Step 2: Initialize `MTimer`
+### Step 2: Initialize MTimer
 Initialising using `String` value 
 ``` swift
 let id = MTimerID(rawValue: "Some Timer ID")
