@@ -28,7 +28,7 @@ let id = MTimerID(rawValue: "Some Timer ID")
 let timer = MTimer(id)
 ```
 
-Initialising using static value 
+Initialising using static `MTimerID` value 
 ``` swift
 let timer = MTimerID(.id1)
 ```
