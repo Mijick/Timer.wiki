@@ -28,7 +28,6 @@ MTimer offers a few basic settings. To get it started, just call the `start()` f
     func startTimer() throws {
         try MTimer(.id)
             .publish(every: 1, tolerance: 0.7, onTimeUpdate)
-            .start()
     }
     func onTimeUpdate(_ time: MTime) {
         self.time = time
@@ -48,7 +47,6 @@ struct ExampleView: View {
     func startTimer() throws {
         try MTimer(.id)
             .publish(every: 1, tolerance: 0.7, currentTime: $time)
-            .start()
     }
 }
 ```
