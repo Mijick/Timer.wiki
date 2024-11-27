@@ -50,6 +50,7 @@ struct ExampleView: View {
     }
 }
 ```
+2. Start the timer [Timer Start-Up](Timer-Start-Up)
 
 ## See also
 - [Timer Initialising](Timer-Initialising)
