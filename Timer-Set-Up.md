@@ -4,7 +4,7 @@
 
 ### Overview
 
-MTimer offers a few basic settings. To get it started, just call the `start()` function (See [Timer Start-Up](Timer-Start-Up) page). However, you might want to check the timer's current state - not just when it runs out, but perhaps every second. To achieve this, you can use the `publish()` method 
+MTimer offers a few basic settings. To start it, just call the `start()` function (See [Timer Start-Up](Timer-Start-Up) page). However, you might want to check the timer's current state - not just when it runs out, but perhaps every second. To achieve this, you can use the `publish()` method 
 
 ### Available Methods
 - ``func publish(every time: TimeInterval, tolerance: TimeInterval = 0.4, _ completion: @escaping (_ currentTime: MTime) -> ()) throws -> MTimer``
