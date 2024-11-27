@@ -53,5 +53,6 @@ struct ExampleView: View {
 
 ## See also
 - [Timer Initialising](Timer-Initialising)
+- [Timer Start-Up](Timer-Start-Up)
 - [Timer State Control](Timer-State-Control)
 - [Timer State Observing](Timer-State-Observing)
