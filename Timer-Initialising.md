@@ -34,3 +34,7 @@ Initialising using static `MTimerID` value
 ``` swift
 let timer = MTimerID(.id1)
 ```
+## See also
+- [Timer Set-Up](Timer-Set-Up)
+- [Timer State Control](Timer-State-Control)
+- [Timer State Observing](Timer-State-Observing)
