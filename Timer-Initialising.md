@@ -36,5 +36,6 @@ let timer = MTimerID(.id1)
 ```
 ## See also
 - [Timer Set-Up](Timer-Set-Up)
+- [Timer Start-Up](Timer-Start-Up)
 - [Timer State Control](Timer-State-Control)
 - [Timer State Observing](Timer-State-Observing)
