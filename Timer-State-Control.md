@@ -6,31 +6,42 @@ There are various methods available for managing the timer's state, including st
 ### Available Methods
  - `start` methods. 
    - To get more information about how to start the timer see [Timer Set-Up](Timer-Set-Up) page. 
+
 - `func cancel()`
   - Stop the timer
   - Resets its current time to the initial value.
 ``` swift
 MTimer(.id).cancel()
 ```
+
 - `func pause()`
   - Pause the timer.
 ``` swift
 MTimer(.id).pause()
 ```
+
 - `func resume() throws`
   - Resume the paused timer.
 ``` swift
 try MTimer(.id).resume()
 ```
+
 - `func skip() throws`
   - Stop the timer
   - Updates timer status to the final state
 ``` swift
 try MTimer(.id).skip()
 ```
+
 - `func reset()`
   - Stop the timer
   - Resets all timer states to default
 ``` swift 
 MTimer(.id).reset()
 ```
+
+### See also
+- [Timer Initialising](Timer-Initialising)
+- [Timer Set-Up](Timer-Set-Up)
+- [Timer Start-Up](Timer-Start-Up)
+- [Timer State Observing](Timer-State-Observing)
