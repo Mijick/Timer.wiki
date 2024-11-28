@@ -5,7 +5,7 @@ There are various methods available for managing the timer's state, including st
 
 ### Available Methods
  - `start` methods. 
-   - To get more information about how to start the timer see [Timer Set-Up](Timer-Set-Up) page. 
+   - To get more information about how to start the timer see [Timer Start-Up](Timer-Start-Up) page. 
 
 - `func cancel()`
   - Stop the timer
