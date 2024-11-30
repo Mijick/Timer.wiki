@@ -67,6 +67,37 @@ private extension ExampleView {
 }
 ```
 
+#### Bind changes
+``` swift
+struct ExampleView: View {
+    @State var progress: Double = 0
+    @State var status: MTimerStatus = .notStarted
+    @State var time: MTime = .init()
+    
+    var body: some View {
+        VStack {
+            Text("Status: \(status)")
+            Text("Progress: \(progress)")
+            Text("Time: \(time.toString())")
+            Spacer()
+
+            Button("Start", action: onActionButtonTap)
+        }
+        .padding()
+    }
+}
+
+private extension ExampleView {
+    func onActionButtonTap() {
+       try? MTimer(.id)
+            .publish(every: 1, currentTime: $time)
+            .bindTimerStatus(timerStatus: $status)
+            .bindTimerProgress(progress: $progress)
+            .start(to: 10)
+    }
+}
+```
+
 #### Observing state with Combine
 ``` swift
 import Combine
@@ -133,37 +164,6 @@ private extension ExampleView {
              .onTimerStatusChange { status = $0 }
              .onTimerProgressChange { progress = $0 }
              .start(to: 10)
-    }
-}
-```
-
-#### Bind changes
-``` swift
-struct ExampleView: View {
-    @State var progress: Double = 0
-    @State var status: MTimerStatus = .notStarted
-    @State var time: MTime = .init()
-    
-    var body: some View {
-        VStack {
-            Text("Status: \(status)")
-            Text("Progress: \(progress)")
-            Text("Time: \(time.toString())")
-            Spacer()
-
-            Button("Start", action: onActionButtonTap)
-        }
-        .padding()
-    }
-}
-
-private extension ExampleView {
-    func onActionButtonTap() {
-       try? MTimer(.id)
-            .publish(every: 1, currentTime: $time)
-            .bindTimerStatus(timerStatus: $status)
-            .bindTimerProgress(progress: $progress)
-            .start(to: 10)
     }
 }
 ```
