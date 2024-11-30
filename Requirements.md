@@ -1,4 +1,4 @@
-> **Why is a raven like a writing desk?**
+> **Jeżeli nie wiesz, dokąd chcesz iść, nie ma znaczenia, którą drogą pójdziesz**
 ## Requirements
 
 | Platform | Minimum Supported Version |
