@@ -1,3 +1,5 @@
+> **Po cóż – pomyślała – udawać dwie osoby naraz, kiedy ledwie wystarczy mnie na jedną, godną szacunku osobę?**
+
 ## Timer Start Up
 
 ### Overview
