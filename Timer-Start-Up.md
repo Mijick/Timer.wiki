@@ -1,4 +1,4 @@
-> **Po cóż – pomyślała – udawać dwie osoby naraz, kiedy ledwie wystarczy mnie na jedną, godną szacunku osobę?**
+> **Tutaj, aby utrzymać się w tym samym miejscu (…), trzeba biec, ile sił. **
 
 ## Timer Start Up
 
