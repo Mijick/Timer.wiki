@@ -1,5 +1,4 @@
-> **Alice:** How long is forever? <br />
- **White Rabbit:** Sometimes, just one second.
+> **Jak długo trwa wieczność? Czasami tylko sekundę – odparł Królik.**
 
 
 
