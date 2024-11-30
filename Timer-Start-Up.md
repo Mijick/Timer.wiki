@@ -1,4 +1,4 @@
-> **Tutaj, aby utrzymać się w tym samym miejscu (…), trzeba biec, ile sił. **
+> **Tutaj, aby utrzymać się w tym samym miejscu (…), trzeba biec, ile sił**
 
 ## Timer Start Up
 
