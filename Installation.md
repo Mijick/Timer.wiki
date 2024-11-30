@@ -1,3 +1,5 @@
+> **Podążaj za białym królikiem.**
+
 ## Installation
 
 ### Swift Package Manager
