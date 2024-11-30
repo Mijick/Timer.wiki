@@ -7,9 +7,11 @@
 ### Getting Started
 - [Requirements](Requirements)
 - [Installation](Installation)
-- [Setup](Setup)
-- [Timer Declaration](Timer-Declaration)
-- [Timer State Control](Timer-Declaration)
+- [Timer Initialising](Timer-Initialising)
+- [Timer Set-Up](Timer-Set-Up)
+- [Timer Start-Up](Timer-Start-Up)
+- [Timer State Control](Timer-State-Control)
+- [Timer State Observing](Timer-State-Observing)
 
 ## Communication
 > [!Important]
