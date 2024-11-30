@@ -1,4 +1,4 @@
-> **Gdyby każdy pilnował własnego nosa [...] świat kręciłby się znacznie szybciej, niż się kręci.**
+> **Gdyby wszyscy zajmowali się tylko swoimi własnymi sprawami, Ziemia obracałaby się z pewnością szybciej, niż się obraca.**
 
 ## Timer State Observing
 
