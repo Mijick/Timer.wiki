@@ -1,4 +1,4 @@
-> **No, ale widać wyraźnie, że przez trzysta sześćdziesiąt cztery dni w roku możesz dostawać prezenty bezurodzinowe**
+> **W tym właśnie sęk, że Czas nie znosi, aby go zabijano. Gdybyś była z nim w dobrych stosunkach zrobiłby dla Ciebie z twoim zegarem wszystko, co byś tylko chciała**
 
 ## Timer Set Up
 
