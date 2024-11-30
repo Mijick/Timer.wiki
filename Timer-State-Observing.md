@@ -101,7 +101,6 @@ private extension ExampleView {
 #### Observing state with Combine
 ``` swift
 import Combine
-import MijickTimer
 
 @MainActor class ViewModel {
     private var cancellable: Set<AnyCancellable> = []
