@@ -1,3 +1,5 @@
+> **Gdyby każdy pilnował własnego nosa [...] świat kręciłby się znacznie szybciej, niż się kręci.**
+
 ## Timer State Observing
 
 ### Overview
