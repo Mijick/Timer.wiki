@@ -41,6 +41,41 @@ The library offers various ways to monitor updates to the timer state. You can u
 
 #### Observing state with Publishers 
 
+``` swift
+struct ExampleView: View {
+    @ObservedObject var timer = MTimer(.id)
+    
+    var body: some View {
+        VStack {
+            createTextViews()
+            Spacer()
+            createActionButton()
+        }
+        .padding()
+    }
+}
+
+private extension ExampleView {
+    func createTextViews() -> some View {
+        VStack {
+            Text("Status: \(timer.timerStatus)")
+            Text("Progress: \(timer.timerProgress)")
+            Text("Time: \(timer.timerTime.toString())")
+        }
+    }
+    func createActionButton() -> some View {
+        Button("Start", action: onActionButtonTap)
+    }
+}
+
+private extension ExampleView {
+    func onActionButtonTap() {
+        try? timer
+            .publish(every: 1, tolerance: 0.8)
+            .start(to: 16)
+    }
+}
+```
 
 #### Observing state with Combine
 ``` swift
