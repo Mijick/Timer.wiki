@@ -8,18 +8,18 @@ The library offers various ways to monitor updates to the timer state. You can u
 
 ### Available Properties
 - `@Published var timerTime: MTime`
-  - Timer time publisher
+  - Current time publisher
   - By default, updates are triggered each time the timer status is marked as `finished`. 
 
 - `@Published public var timerStatus: MTimerStatus`
-  - Timer status publisher
+  - Status publisher
   - Available states: `notStarted`, `inProgress`, `cancelled`, `paused`, `finished`
   - Value updates: 
      - if timer is over
      - on using control methods. See all methods here [Timer State Control](Timer-State-Control)
  
 -  `@Published public private(set) var timerProgress`
-   - Timer progress publisher 
+   - Progress publisher 
    - By default, updates are triggered each time the timer status is marked as `finished`.
 
 
@@ -37,7 +37,48 @@ The library offers various ways to monitor updates to the timer state. You can u
 - `func bindTimerProgress(progress: Binding<Double>) -> MTimer`
   - Publishes the timer progress changes.
 
+### Usage
+
+#### Observing state with Publishers 
 
 
+#### Observing state with Combine
+``` swift
+import Combine
+import MijickTimer
 
+@MainActor class ViewModel {
+    private var cancellable: Set<AnyCancellable> = []
+    let timer = MTimer(.id)
+    
+    init() { observeTimer() }
+}
 
+private extension ViewModel {
+    func observeTimer() {
+        observeStatus()
+        observeProgress()
+        observeTime()
+    }
+}
+
+private extension ViewModel {
+    func observeStatus() {
+        timer.$timerStatus
+            .sink { print("Status: ", $0) }
+            .store(in: &cancellable)
+    }
+    func observeProgress() {
+        timer.$timerProgress
+            .sink { print("Progress: ", $0) }
+            .store(in: &cancellable)
+    }
+    func observeTime() {
+        timer.$timerTime
+            .sink { print("Time: ", $0.toString()) }
+            .store(in: &cancellable)
+    }
+}
+```
+
+#### Observing state with Callbacks 
