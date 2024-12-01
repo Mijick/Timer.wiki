@@ -1,4 +1,4 @@
-> **Jak długo trwa wieczność? Czasami tylko sekundę – odparł Królik.**
+> **Jak długo trwa wieczność? Czasami tylko sekundę – odparł Królik**
 
 
 
