@@ -1,8 +1,6 @@
 > **Jak długo trwa wieczność? Czasami tylko sekundę – odparł Królik**
 
 
-
-
 ### Getting Started
 - [Requirements](Requirements)
 - [Installation](Installation)
