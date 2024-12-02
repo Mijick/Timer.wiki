@@ -7,7 +7,7 @@
   - We decided to change the way we work with timers. Each new instance of the timer must be registered.
   - The `MijickTimer` now allows you to observe state changes in very different ways. Just choose which one you prefer more. 
 
-#### Renames 
+#### Updates of old features 
 - There are no more static methods to control the state of the timer. It is necessary to create an object and then call set-up and state control methods. 
 - The initialization of the new `MTimer` object has been changed: `MTimer.createNewInstance()` -> `MTimer(MTimerID(rawValue: "Your_Custom_ID"))`
 - Method `stop()` renamed to `cancel()`
