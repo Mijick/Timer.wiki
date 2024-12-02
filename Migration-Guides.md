@@ -9,7 +9,6 @@
 - There are no more static methods to control the state of the timer. It is necessary to create an object and then call set-up and state control methods. 
 - The initialization of the new `MTimer` object has been changed: `MTimer.createNewInstance()` -> `MTimer(MTimerID(rawValue: "Your_Custom_ID"))`
 - Method `stop()` renamed to `cancel()`
-- 
 
 #### New Features
 - Added new control method `skip()` that allows to skip timer to it's final state.
