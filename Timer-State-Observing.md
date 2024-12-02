@@ -39,7 +39,7 @@ The library offers various ways to monitor updates to the timer state. You can u
 - `func bindTimerProgress(progress: Binding<Double>) -> MTimer`
   - Publishes the timer progress changes.
 
-### Usage
+### Code Examples
 
 #### Observing state with Publishers 
 
