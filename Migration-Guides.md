@@ -17,4 +17,5 @@
 - It is no longer necessary to call the `publish()` function to make the timer work. All you need to do is initialize `MTimer` and call `start()`. The state will be updated when the timer expires. 
 - The status of the timer is expanded. Available statuses: `notStarted`, `running`, `finished`, `paused`.
 - `MTimer` has become an `ObservableObject`. This means that you can observe updates to its `Published` values: `timerTime`, `timerStatus`, `timerProgress`.
+- Added visionOS support.
 
