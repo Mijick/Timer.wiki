@@ -8,6 +8,12 @@ The library offers various ways to monitor updates to the timer state. You can u
 >[!Important] 
 > The frequency for calling `Completion` block, updating `Binding` values and `Publishers` can be configured with function `publish`. See more here [Timer Set-Up](Timer-Set-Up)
 
+### Ways to observe changes
+- Observe with [**publishers**](#observing-state-with-publishers). 
+- [**Bind**](#bind-changes) changes.
+- [**Subscribe**](#observing-state-with-combine) on changes.  
+- Get updated with [**callbacks**](#observing-state-with-callbacks).
+
 ### Available Properties
 - `@Published var timerTime: MTime`
   - Current time publisher
