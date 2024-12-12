@@ -1,3 +1,5 @@
+![hero](https://github.com/user-attachments/assets/b8c4dfc7-e4ec-4159-946e-87f6eb7f864d)
+
 > **Jak długo trwa wieczność? Czasami tylko sekundę – odparł Królik**
 
 
