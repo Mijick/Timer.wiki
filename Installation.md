@@ -15,7 +15,7 @@
 $ sudo gem install cocoapods
 ```
 
-Once installed, specify `MijickPopups` to a target in your Podfile:
+Once installed, specify `MijickTimer` to a target in your Podfile:
 ``` Ruby
 source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '12.0'
